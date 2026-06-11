@@ -1,0 +1,11 @@
+{
+  "name": "Devour Elevation PM V9.3",
+  "short_name": "Devour PM 9.2.1",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#111111",
+  "theme_color": "#f97316",
+  "icons": [
+    {"src":"icon.svg","sizes":"any","type":"image/svg+xml"}
+  ]
+}
